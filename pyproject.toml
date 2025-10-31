@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "wt4-niryo"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Luiz Cordeiro",email = "lcsn@softex.cin.ufpe.br"}
+]
+
+[tool.poetry.dependencies]
+python = "3.8.10"
+numpy = "1.24.4"
+pyniryo = "1.1.1"
+python-dotenv = "^1.0.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
